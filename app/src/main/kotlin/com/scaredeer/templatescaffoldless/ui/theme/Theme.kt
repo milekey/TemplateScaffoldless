@@ -56,7 +56,7 @@ fun AppTheme(
 
     // cf. https://developer.android.com/codelabs/basic-android-kotlin-compose-practice-superheroes?hl=ja#2
     @Suppress("Deprecation")
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) { // API-35 (Android 15)
         val view = LocalView.current
         if (!view.isInEditMode) {
             SideEffect {

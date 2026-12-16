@@ -16,13 +16,13 @@ android {
         minSdk = 24
         targetSdk = 37
         versionCode = 1
-        versionName = "20261215"
+        versionName = "20261216"
     }
 
     buildTypes {
         release {
             optimization {
-                enable = true // Enables code and resource optimizations.
+                enable = true
                 packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
@@ -37,8 +37,6 @@ android {
 }
 
 dependencies {
-    implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
